@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # weather_app_final
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# mobile-app-final-2025891233
+>>>>>>> dbd3f2f7b308176961e75c852fd1456b1970f07b
